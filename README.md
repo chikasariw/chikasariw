@@ -5,7 +5,6 @@
 <ul>
   <li>🔭 I’m currently working on <strong>my portfolio!</strong> (please stay tuned)</li>
   <li>🌱 I’m currently learning <strong>Next.js</strong> and <strong>Tailwind CSS</strong></li>
-  <li>📝 I regularly write on <a href="https://medium.com/@kosmikarchive" target="_blank">Medium</a></li>
   <li>📫 How to reach me: <strong>chikasariw@gmail.com</strong></li>
   <li>⚡ Fun fact: <strong>I love reading novels!</strong></li>
 </ul>
